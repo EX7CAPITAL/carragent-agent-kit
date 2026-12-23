@@ -1,4 +1,4 @@
-# The kit's CI, in its public repository (github.com/vicenccc/carragent-agent-kit). In the site's repository this file sits under
+# The kit's CI, in its public repository (github.com/EX7CAPITAL/carragent-agent-kit). In the site's repository this file sits under
 # agent-kit/ and GitHub does not run it.
 #
 # Every push and pull request: both SDKs' tests, offline.

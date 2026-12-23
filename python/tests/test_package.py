@@ -117,7 +117,7 @@ class MetadataTest(unittest.TestCase):
             {
                 "Homepage": "https://carragent.com/developers",
                 "Documentation": "https://carragent.com/developers#sdks",
-                "Repository": "https://github.com/vicenccc/carragent-agent-kit",
+                "Repository": "https://github.com/EX7CAPITAL/carragent-agent-kit",
             },
         )
 

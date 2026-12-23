@@ -4,7 +4,7 @@ For AI coding agents. Two cases: you are using Carragent (calling its API, or wr
 
 ## What Carragent is
 
-[Carragent](https://carragent.com) is a self-serve platform of AI agents for small businesses in Canada, the United States and Latin America (English, Spanish, French). A business connects its tools, and the agents chase overdue invoices, confirm appointments, follow up leads, ask for reviews, watch stock and send a Monday report. Anything important waits for the owner's approval.
+[Carragent](https://carragent.com) is a self-serve platform of AI agents for small businesses around the world (a dashboard in 23 languages; the agents write in English, Spanish and French). A business connects its tools, and the agents chase overdue invoices, confirm appointments, follow up leads, ask for reviews, watch stock and send a Monday report. Anything important waits for the owner's approval.
 
 ## What you can call
 
