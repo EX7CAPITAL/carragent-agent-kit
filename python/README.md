@@ -7,7 +7,7 @@ The API needs no account and no key. This package reads it. It does not sign any
 ## Install
 
 ```sh
-pip install carragent
+pip install "git+https://github.com/EX7CAPITAL/carragent-agent-kit#subdirectory=python"
 ```
 
 ## Use
@@ -131,6 +131,6 @@ When a token expires, the API answers 401 `invalid_token` even though it is publ
 ## Links
 
 - Developer guide: <https://carragent.com/developers>
-- This package is part of the [Carragent agent kit](https://github.com/vicenccc/carragent-agent-kit), which also holds a Go client, the MCP configuration and four skills for coding agents.
+- This package is part of the [Carragent agent kit](https://github.com/EX7CAPITAL/carragent-agent-kit), which also holds a Go client, the MCP configuration and four skills for coding agents.
 
 MIT licensed.

@@ -32,7 +32,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://carragent.com/developers"
 Documentation = "https://carragent.com/developers#sdks"
-Repository = "https://github.com/vicenccc/carragent-agent-kit"
+Repository = "https://github.com/EX7CAPITAL/carragent-agent-kit"
 
 # Core metadata 2.4 is the first with an SPDX license expression (PEP 639). Pinned, so that the next hatchling's newer
 # default cannot make PyPI refuse an upload.
