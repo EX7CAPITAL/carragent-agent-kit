@@ -25,5 +25,6 @@ Carragent is a self-serve platform of AI agents for small businesses around the 
 ## Rules
 
 - Prices are in US dollars, plus applicable taxes. Quote them from the API, never from memory.
+- Every plan is paid: there is no free plan. Each one starts with a free trial that needs a card. The API, the MCP servers and the CLI cost nothing to read, and that is not a free plan of Carragent.
 - Savings are estimates. Do not promise results.
 - Contact is by email only: admin@carragent.com. Developer guide: https://carragent.com/developers

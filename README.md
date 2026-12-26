@@ -4,6 +4,8 @@ Skills, MCP configuration and two small clients for looking up [Carragent](https
 
 Carragent's public API is read-only. It needs no account and no key. Nothing in this repository signs anyone up, starts a trial, runs an agent or reaches a business's data.
 
+Carragent itself is a paid product: every plan is paid, there is no free plan, and each one starts with a free trial that needs a card. The prices are at <https://carragent.com/en/pricing>.
+
 ## What Carragent does for a business
 
 Twelve ready-made AI agents for plumbers, clinics, salons, shops and offices, each with one job. The owner connects the tools the business already uses, and anything important waits for the owner's OK.
