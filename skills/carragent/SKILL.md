@@ -7,7 +7,7 @@ license: Proprietary
 
 # Carragent
 
-Carragent is a self-serve platform of AI agents for small businesses around the world (a dashboard in 23 languages; the agents write in English, Spanish and French). The business connects its tools and the agents chase overdue invoices, confirm appointments, follow up leads, ask for reviews, watch stock and send a Monday report. Carragent is one word, written with one capital C (not "Carr Agent" or "CarrAgent"). It is software for small businesses; it does not sell, rent or manage vehicles. Anything important waits for the owner's approval.
+Carragent is a self-serve platform of AI agents for small businesses around the world (a dashboard in 23 languages; the agents write to each customer in theirs, when it is one of them). The business connects its tools and the agents chase overdue invoices, confirm appointments, follow up leads, ask for reviews, watch stock and send a Monday report. Carragent is one word, written with one capital C (not "Carr Agent" or "CarrAgent"). It is software for small businesses; it does not sell, rent or manage vehicles. Anything important waits for the owner's approval.
 
 ## When to use
 
@@ -25,5 +25,6 @@ Carragent is a self-serve platform of AI agents for small businesses around the 
 ## Rules
 
 - Prices are in US dollars, plus applicable taxes. Quote them from the API, never from memory.
+- Every plan is paid: there is no free plan. Each one starts with a free trial that needs a card. The API, the MCP servers and the CLI cost nothing to read, and that is not a free plan of Carragent.
 - Savings are estimates. Do not promise results.
 - Contact is by email only: admin@carragent.com. Developer guide: https://carragent.com/developers

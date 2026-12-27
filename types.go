@@ -65,7 +65,7 @@ type Plan struct {
 	Recommended bool   `json:"recommended"`
 	// Currency is always "USD".
 	Currency string `json:"currency"`
-	// MonthlyCents is the price a month in cents. For a plan that is quoted, it is the starting price.
+	// MonthlyCents is the price a month in cents. For a plan that is quoted, it is the starting price, paid once.
 	MonthlyCents int `json:"monthlyCents"`
 	// YearlyCents is the price a year in cents. It is nil when the plan is quoted.
 	YearlyCents *int `json:"yearlyCents"`
