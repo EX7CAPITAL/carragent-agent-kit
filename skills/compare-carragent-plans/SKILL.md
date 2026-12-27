@@ -29,9 +29,9 @@ Carragent's plans, prices and terms are public. Read them from the API every tim
    - `data` has one object per plan: `id`, `name`, `summary`, `forWho`, `recommended`, `selfServe`, `monthlyCents`, `yearlyCents` and `limits`.
    - Prices are integers in US cents (divide by 100 for dollars) and `currency` is always `USD`. `yearlyCents` is null when the plan is quoted.
    - `selfServe: false` means the plan is quoted by email (admin@carragent.com), and `monthlyCents` is its starting price, paid once, not every month.
-   - `limits` has `agents`, `connections`, `messagesPerMonth` and `seats`. null means unlimited or quoted.
+   - `limits` has `agents` (of the user's choice, besides the Monday report, which every plan includes), `connections`, `messagesPerMonth` and `seats`. null means unlimited or quoted.
    - `recommended` marks the plan Carragent suggests starting with.
-   - `terms` has `trialDays` (the free trial), `annualRefundDays` (a yearly plan cancelled within that many days is refunded in full), `setupFee` (0) and `contract` (false).
+   - `terms` has `trialDays` (the free trial, which needs a card), `annualRefundDays` (a yearly plan cancelled within that many days is refunded in full), `setupFee` (0) and `contract` (false).
 3. Compare on what the user cares about: the monthly and yearly price, and the limits that would bind (agents, connections, messages, seats). If you work out a difference, such as twelve times `monthlyCents` against `yearlyCents`, show the numbers and say it is arithmetic on the listed prices.
 4. Answer in plain sentences with the currency and the tax note, then the trial and refund terms.
 

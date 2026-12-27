@@ -67,7 +67,7 @@ class Plan(TypedDict):
     currency: str
     """Always ``USD``. Prices are before applicable taxes."""
     monthlyCents: int
-    """The price a month in cents; for a plan that is quoted, its starting price."""
+    """The price a month in cents; for a plan that is quoted, its starting price, paid once."""
     yearlyCents: Optional[int]
     """The price a year in cents, or ``None`` when the plan is quoted."""
     selfServe: bool
